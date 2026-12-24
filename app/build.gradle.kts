@@ -147,7 +147,7 @@ afterEvaluate {
 }
 
 dependencies {
-    implementation(platform("androidx.compose:compose-bom:2026.09.00"))
+    implementation(platform("androidx.compose:compose-bom:2026.12.00"))
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.ui:ui-graphics")
     implementation("androidx.compose.ui:ui-tooling-preview")
@@ -158,25 +158,25 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.6")
     implementation("androidx.lifecycle:lifecycle-service:2.8.6")
     implementation("androidx.navigation:navigation-compose:2.10.2")
-    implementation("androidx.core:core-ktx:1.19.1")
+    implementation("androidx.core:core-ktx:1.20.0")
 
     implementation("androidx.room:room-runtime:2.8.5")
     implementation("androidx.room:room-ktx:2.8.5")
     ksp("androidx.room:room-compiler:2.8.5")
 
-    implementation("org.bouncycastle:bcprov-jdk18on:1.86")
+    implementation("org.bouncycastle:bcprov-jdk18on:1.87")
 
     // GitHub feedback reporter dependencies
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.11.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
     implementation("com.squareup.retrofit2:retrofit:3.0.0")
     implementation("com.squareup.retrofit2:converter-kotlinx-serialization:3.0.0")
-    implementation("com.squareup.okhttp3:okhttp:5.5.0")
-    implementation("com.squareup.okhttp3:logging-interceptor:5.5.0")
+    implementation("com.squareup.okhttp3:okhttp:5.5.1")
+    implementation("com.squareup.okhttp3:logging-interceptor:5.5.1")
     implementation("androidx.datastore:datastore-preferences:1.2.1")
-    implementation("io.coil-kt.coil3:coil-compose:3.6.3")
+    implementation("io.coil-kt.coil3:coil-compose:3.7.0")
 
     // On-device Gemma 4 inference (fully offline once the model file is downloaded).
-    implementation("com.google.ai.edge.litertlm:litertlm-android:0.14.0")
+    implementation("com.google.ai.edge.litertlm:litertlm-android:0.21.0")
 
     // Firebase
     implementation(platform("com.google.firebase:firebase-bom:34.19.0"))
@@ -186,7 +186,7 @@ dependencies {
 
     // AdMob (banner + interstitial); shown only while the walkie-talkie entitlement is locked —
     // see AdsManager.kt.
-    implementation("com.google.android.gms:play-services-ads:25.5.0")
+    implementation("com.google.android.gms:play-services-ads:25.6.0")
     implementation("com.google.android.play:review-ktx:2.0.2")
 
     debugImplementation("androidx.compose.ui:ui-tooling")
@@ -194,7 +194,7 @@ dependencies {
     testImplementation("junit:junit:4.13.2")
 
     // Play flavor: Google Play Billing for the one-time purchase + subscription-with-trial.
-    "playImplementation"("com.android.billingclient:billing-ktx:9.1.0")
+    "playImplementation"("com.android.billingclient:billing-ktx:9.2.1")
     // Github flavor: opens the Cloudflare Worker's Stripe Checkout URL in a Custom Tab; the
     // Retrofit/OkHttp/kotlinx-serialization deps it needs for talking to the Worker are already
     // shared dependencies above (used by the feedback feature), so nothing extra needed there.
